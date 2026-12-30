@@ -1,0 +1,820 @@
+{
+  "apps": [
+    {
+      "id": "Google.Chrome",
+      "name": "Google Chrome",
+      "category": "Браузеры",
+      "description": "Быстрый браузер от Google.",
+      "domain": "google.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Mozilla.Firefox",
+      "name": "Mozilla Firefox",
+      "category": "Браузеры",
+      "description": "Браузер Mozilla с защитой приватности.",
+      "domain": "mozilla.org",
+      "supportsLocation": true
+    },
+    {
+      "id": "Yandex.Browser",
+      "name": "Яндекс Браузер",
+      "category": "Браузеры",
+      "description": "Браузер Яндекса с Алисой и переводом.",
+      "domain": "yandex.ru",
+      "supportsLocation": false
+    },
+    {
+      "id": "Brave.Brave",
+      "name": "Brave",
+      "category": "Браузеры",
+      "description": "Браузер с встроенной блокировкой рекламы.",
+      "domain": "brave.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Microsoft.Edge",
+      "name": "Microsoft Edge",
+      "category": "Браузеры",
+      "description": "Браузер Microsoft на движке Chromium.",
+      "domain": "edge.microsoft.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Opera.OperaGX",
+      "name": "Opera GX",
+      "category": "Браузеры",
+      "description": "Игровой браузер с ограничителями ресурсов.",
+      "domain": "opera.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Valve.Steam",
+      "name": "Steam",
+      "category": "Игры",
+      "description": "Игровая платформа Valve.",
+      "domain": "steampowered.com",
+      "supportsLocation": false,
+      "autostartTarget": "%ProgramFiles(x86)%\\Steam\\steam.exe"
+    },
+    {
+      "id": "EpicGames.EpicGamesLauncher",
+      "name": "Epic Games Launcher",
+      "category": "Игры",
+      "description": "Магазин и лаунчер Epic Games.",
+      "domain": "epicgames.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "ElectronicArts.EADesktop",
+      "name": "EA App",
+      "category": "Игры",
+      "description": "Лаунчер игр Electronic Arts.",
+      "domain": "ea.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Ubisoft.Connect",
+      "name": "Ubisoft Connect",
+      "category": "Игры",
+      "description": "Лаунчер и магазин игр Ubisoft.",
+      "domain": "ubisoft.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "GOG.Galaxy",
+      "name": "GOG Galaxy",
+      "category": "Игры",
+      "description": "Клиент магазина GOG без DRM.",
+      "domain": "gog.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Blizzard.BattleNet",
+      "name": "Battle.net",
+      "category": "Игры",
+      "description": "Лаунчер игр Blizzard.",
+      "domain": "battle.net",
+      "supportsLocation": false
+    },
+    {
+      "id": "Discord.Discord",
+      "name": "Discord",
+      "category": "Игры",
+      "description": "Голосовой чат и сообщества.",
+      "domain": "discord.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "PrismLauncher.PrismLauncher",
+      "name": "Prism Launcher",
+      "category": "Игры",
+      "description": "Лаунчер Minecraft с модами и сборками.",
+      "domain": "prismlauncher.org",
+      "supportsLocation": false
+    },
+    {
+      "id": "Telegram.TelegramDesktop",
+      "name": "Telegram Desktop",
+      "category": "Общение",
+      "description": "Мессенджер Telegram.",
+      "domain": "telegram.org",
+      "supportsLocation": false,
+      "autostartTarget": "%APPDATA%\\Telegram Desktop\\Telegram.exe"
+    },
+    {
+      "id": "WhatsApp.WhatsApp",
+      "wingetId": "9NKSQGP7F2NH",
+      "name": "WhatsApp",
+      "category": "Общение",
+      "description": "Мессенджер WhatsApp для Windows (Microsoft Store).",
+      "domain": "whatsapp.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Rakuten.Viber",
+      "name": "Viber",
+      "category": "Общение",
+      "description": "Мессенджер и звонки Viber.",
+      "domain": "viber.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Zoom.Zoom",
+      "name": "Zoom",
+      "category": "Общение",
+      "description": "Видеоконференции и звонки.",
+      "domain": "zoom.us",
+      "supportsLocation": false
+    },
+    {
+      "id": "TeamSpeakSystems.TeamSpeakClient",
+      "name": "TeamSpeak 3",
+      "category": "Общение",
+      "description": "Голосовой чат для команд.",
+      "domain": "teamspeak.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "VideoLAN.VLC",
+      "name": "VLC",
+      "category": "Мультимедиа",
+      "description": "Медиаплеер для любого формата.",
+      "domain": "videolan.org",
+      "supportsLocation": true
+    },
+    {
+      "id": "mpv-player.mpv",
+      "name": "mpv",
+      "category": "Мультимедиа",
+      "description": "Лёгкий и быстрый медиаплеер.",
+      "domain": "mpv.io",
+      "supportsLocation": false
+    },
+    {
+      "id": "Spotify.Spotify",
+      "name": "Spotify",
+      "category": "Мультимедиа",
+      "description": "Музыкальный стриминговый сервис.",
+      "domain": "spotify.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Yandex.Music",
+      "name": "Яндекс Музыка",
+      "category": "Мультимедиа",
+      "description": "Стриминг музыки и подкастов.",
+      "domain": "music.yandex.ru",
+      "supportsLocation": false
+    },
+    {
+      "id": "OBSProject.OBSStudio",
+      "name": "OBS Studio",
+      "category": "Мультимедиа",
+      "description": "Запись и стриминг экрана.",
+      "domain": "obsproject.com",
+      "supportsLocation": true
+    },
+    {
+      "id": "ShareX.ShareX",
+      "name": "ShareX",
+      "category": "Мультимедиа",
+      "description": "Скриншоты, запись экрана и загрузка файлов.",
+      "domain": "getsharex.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "GIMP.GIMP",
+      "name": "GIMP",
+      "category": "Мультимедиа",
+      "description": "Растровый графический редактор.",
+      "domain": "gimp.org",
+      "supportsLocation": true
+    },
+    {
+      "id": "dotPDN.PaintDotNet",
+      "name": "Paint.NET",
+      "category": "Мультимедиа",
+      "description": "Простой редактор изображений.",
+      "domain": "getpaint.net",
+      "supportsLocation": false
+    },
+    {
+      "id": "KDE.Krita",
+      "name": "Krita",
+      "category": "Мультимедиа",
+      "description": "Редактор цифровой живописи и рисования.",
+      "domain": "krita.org",
+      "supportsLocation": true
+    },
+    {
+      "id": "Audacity.Audacity",
+      "name": "Audacity",
+      "category": "Мультимедиа",
+      "description": "Аудиоредактор и запись звука.",
+      "domain": "audacityteam.org",
+      "supportsLocation": true
+    },
+    {
+      "id": "7zip.7zip",
+      "name": "7-Zip",
+      "category": "Утилиты",
+      "description": "Архиватор.",
+      "domain": "7-zip.org",
+      "supportsLocation": true
+    },
+    {
+      "id": "RARLab.WinRAR",
+      "name": "WinRAR",
+      "category": "Утилиты",
+      "description": "Архиватор RAR и ZIP.",
+      "domain": "win-rar.com",
+      "supportsLocation": true
+    },
+    {
+      "id": "voidtools.Everything",
+      "name": "Everything",
+      "category": "Утилиты",
+      "description": "Мгновенный поиск файлов по диску.",
+      "domain": "voidtools.com",
+      "supportsLocation": false,
+      "autostartTarget": "%ProgramFiles%\\Everything\\Everything.exe"
+    },
+    {
+      "id": "Microsoft.PowerToys",
+      "name": "Microsoft PowerToys",
+      "category": "Утилиты",
+      "description": "Набор утилит для Windows.",
+      "domain": "learn.microsoft.com",
+      "supportsLocation": true,
+      "autostartTarget": "%LOCALAPPDATA%\\PowerToys\\PowerToys.exe"
+    },
+    {
+      "id": "qBittorrent.qBittorrent",
+      "name": "qBittorrent",
+      "category": "Утилиты",
+      "description": "Торрент-клиент.",
+      "domain": "qbittorrent.org",
+      "supportsLocation": true,
+      "autostartTarget": "%ProgramFiles%\\qBittorrent\\qbittorrent.exe"
+    },
+    {
+      "id": "RevoUninstaller.RevoUninstaller",
+      "name": "Revo Uninstaller",
+      "category": "Утилиты",
+      "description": "Полное удаление программ.",
+      "domain": "revouninstaller.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "CPUID.CPU-Z",
+      "name": "CPU-Z",
+      "category": "Утилиты",
+      "description": "Информация о процессоре и памяти.",
+      "domain": "cpuid.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "TechPowerUp.GPU-Z",
+      "name": "GPU-Z",
+      "category": "Утилиты",
+      "description": "Информация о видеокарте.",
+      "domain": "techpowerup.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "CrystalDewWorld.CrystalDiskInfo",
+      "name": "CrystalDiskInfo",
+      "category": "Утилиты",
+      "description": "Мониторинг состояния дисков (S.M.A.R.T.).",
+      "domain": "crystalmark.info",
+      "supportsLocation": false
+    },
+    {
+      "id": "REALiX.HWiNFO",
+      "name": "HWiNFO",
+      "category": "Утилиты",
+      "description": "Мониторинг датчиков компьютера.",
+      "domain": "hwinfo.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Rufus.Rufus",
+      "name": "Rufus",
+      "category": "Утилиты",
+      "description": "Создание загрузочных USB-накопителей.",
+      "domain": "rufus.ie",
+      "supportsLocation": false
+    },
+    {
+      "id": "Notepad++.Notepad++",
+      "name": "Notepad++",
+      "category": "Утилиты",
+      "description": "Текстовый редактор с подсветкой кода.",
+      "domain": "notepad-plus-plus.org",
+      "supportsLocation": true
+    },
+    {
+      "id": "KeePassXCTeam.KeePassXC",
+      "name": "KeePassXC",
+      "category": "Утилиты",
+      "description": "Менеджер паролей с открытым кодом.",
+      "domain": "keepassxc.org",
+      "supportsLocation": true
+    },
+    {
+      "id": "github.zapret-discord-youtube",
+      "name": "Zapret (Discord / YouTube)",
+      "category": "Утилиты",
+      "description": "Обход блокировок Discord и YouTube (Flowseal/zapret-discord-youtube).",
+      "domain": "github.com",
+      "icon": "zapret",
+      "supportsLocation": true,
+      "githubRepo": "Flowseal/zapret-discord-youtube",
+      "assetPattern": "*.zip",
+      "extractTo": "C:\\Tools\\Zapret",
+      "autostartTarget": "general.bat"
+    },
+    {
+      "id": "github.tg-ws-proxy",
+      "name": "TG WS Proxy",
+      "category": "Утилиты",
+      "description": "Локальный MTProto-прокси для ускорения загрузки Telegram (Flowseal/tg-ws-proxy).",
+      "domain": "github.com",
+      "icon": "tgwsproxy",
+      "supportsLocation": true,
+      "githubRepo": "Flowseal/tg-ws-proxy",
+      "assetPattern": "TgWsProxy_windows.exe"
+    },
+    {
+      "id": "Microsoft.VisualStudioCode",
+      "name": "Visual Studio Code",
+      "category": "Разработка",
+      "description": "Редактор кода.",
+      "domain": "code.visualstudio.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Git.Git",
+      "name": "Git",
+      "category": "Разработка",
+      "description": "Система контроля версий.",
+      "domain": "git-scm.com",
+      "supportsLocation": true
+    },
+    {
+      "id": "Python.Python.3.12",
+      "name": "Python 3.12",
+      "category": "Разработка",
+      "description": "Интерпретатор Python.",
+      "domain": "python.org",
+      "supportsLocation": true
+    },
+    {
+      "id": "OpenJS.NodeJS.LTS",
+      "name": "Node.js LTS",
+      "category": "Разработка",
+      "description": "Среда выполнения JavaScript.",
+      "domain": "nodejs.org",
+      "supportsLocation": false
+    },
+    {
+      "id": "Docker.DockerDesktop",
+      "name": "Docker Desktop",
+      "category": "Разработка",
+      "description": "Контейнеры и виртуализация приложений.",
+      "domain": "docker.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Microsoft.WindowsTerminal",
+      "name": "Windows Terminal",
+      "category": "Разработка",
+      "description": "Современный терминал с вкладками.",
+      "domain": "apps.microsoft.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Postman.Postman",
+      "name": "Postman",
+      "category": "Разработка",
+      "description": "Тестирование и отладка API.",
+      "domain": "postman.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "DBeaver.DBeaver.Community",
+      "name": "DBeaver Community",
+      "category": "Разработка",
+      "description": "Универсальный клиент баз данных.",
+      "domain": "dbeaver.io",
+      "supportsLocation": false
+    },
+    {
+      "id": "TheDocumentFoundation.LibreOffice",
+      "name": "LibreOffice",
+      "category": "Офис",
+      "description": "Офисный пакет с открытым кодом.",
+      "domain": "libreoffice.org",
+      "supportsLocation": true
+    },
+    {
+      "id": "ONLYOFFICE.DesktopEditors",
+      "name": "ONLYOFFICE",
+      "category": "Офис",
+      "description": "Офисные редакторы документов, таблиц и презентаций.",
+      "domain": "onlyoffice.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "SumatraPDF.SumatraPDF",
+      "name": "SumatraPDF",
+      "category": "Офис",
+      "description": "Быстрый просмотрщик PDF и книг.",
+      "domain": "sumatrapdfreader.org",
+      "supportsLocation": false
+    },
+    {
+      "id": "Adobe.Acrobat.Reader.64-bit",
+      "name": "Acrobat Reader",
+      "category": "Офис",
+      "description": "Просмотр и комментирование PDF.",
+      "domain": "adobe.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Notion.Notion",
+      "name": "Notion",
+      "category": "Офис",
+      "description": "Заметки, базы знаний и задачи.",
+      "domain": "notion.so",
+      "supportsLocation": false
+    },
+    {
+      "id": "Obsidian.Obsidian",
+      "name": "Obsidian",
+      "category": "Офис",
+      "description": "Заметки в формате Markdown.",
+      "domain": "obsidian.md",
+      "supportsLocation": false
+    },
+    {
+      "id": "vc-redist-x64",
+      "name": "Visual C++ Redistributable 2015–2022 (x64)",
+      "category": "Компоненты",
+      "description": "Библиотеки Visual C++ для игр и программ (прямая загрузка с aka.ms).",
+      "domain": "microsoft.com",
+      "icon": "vcredist",
+      "supportsLocation": false,
+      "directUrl": "https://aka.ms/vs/17/release/vc_redist.x64.exe",
+      "silentArgs": "/install /quiet /norestart"
+    },
+    {
+      "id": "vc-redist-x86",
+      "name": "Visual C++ Redistributable 2015–2022 (x86)",
+      "category": "Компоненты",
+      "description": "Библиотеки Visual C++ для 32-битных игр и программ (прямая загрузка с aka.ms).",
+      "domain": "microsoft.com",
+      "icon": "vcredist",
+      "supportsLocation": false,
+      "directUrl": "https://aka.ms/vs/17/release/vc_redist.x86.exe",
+      "silentArgs": "/install /quiet /norestart"
+    },
+    {
+      "id": "Microsoft.VCRedist.2012.x64",
+      "name": "Visual C++ Redistributable 2012 (x64)",
+      "category": "Компоненты",
+      "description": "Библиотеки Visual C++ 2012 для 64-битных программ.",
+      "domain": "microsoft.com",
+      "icon": "vcredist2012",
+      "supportsLocation": false
+    },
+    {
+      "id": "Microsoft.VCRedist.2012.x86",
+      "name": "Visual C++ Redistributable 2012 (x86)",
+      "category": "Компоненты",
+      "description": "Библиотеки Visual C++ 2012 для 32-битных программ.",
+      "domain": "microsoft.com",
+      "icon": "vcredist2012",
+      "supportsLocation": false
+    },
+    {
+      "id": "FinalWire.AIDA64.Extreme",
+      "name": "AIDA64 Extreme",
+      "category": "Утилиты",
+      "description": "Диагностика и тесты железа.",
+      "domain": "aida64.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "OpenAI.ChatGPT",
+      "name": "ChatGPT",
+      "category": "Утилиты",
+      "description": "Десктоп-клиент ChatGPT.",
+      "domain": "chatgpt.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Cloudflare.Warp",
+      "name": "Cloudflare WARP",
+      "category": "Утилиты",
+      "description": "Приватный DNS и VPN от Cloudflare.",
+      "domain": "one.one.one.one",
+      "supportsLocation": false
+    },
+    {
+      "id": "Microsoft.Copilot",
+      "name": "Microsoft Copilot",
+      "category": "Утилиты",
+      "description": "ИИ-помощник Microsoft.",
+      "domain": "copilot.microsoft.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Happ.Happ",
+      "name": "Happ",
+      "category": "Утилиты",
+      "description": "Клиент для прокси и обхода блокировок.",
+      "domain": "happ.su",
+      "supportsLocation": false
+    },
+    {
+      "id": "Microsoft.OneDrive",
+      "name": "Microsoft OneDrive",
+      "category": "Утилиты",
+      "description": "Облачное хранилище Microsoft.",
+      "domain": "onedrive.live.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "MSI.MSICenter",
+      "name": "MSI Center",
+      "category": "Утилиты",
+      "description": "Управление устройствами и подсветкой MSI.",
+      "domain": "msi.com",
+      "icon": "msicenter",
+      "supportsLocation": false
+    },
+    {
+      "id": "Guru3D.RTSS",
+      "name": "RivaTuner Statistics Server",
+      "category": "Утилиты",
+      "description": "Оверлей FPS и ограничение кадров.",
+      "domain": "guru3d.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Guru3D.Afterburner",
+      "name": "MSI Afterburner",
+      "category": "Утилиты",
+      "description": "Разгон и мониторинг видеокарты.",
+      "domain": "msi.com",
+      "icon": "afterburner",
+      "supportsLocation": false
+    },
+    {
+      "id": "CharlesMilette.TranslucentTB",
+      "name": "TranslucentTB",
+      "category": "Утилиты",
+      "description": "Прозрачная панель задач Windows.",
+      "domain": "github.com",
+      "icon": "translucenttb",
+      "supportsLocation": false
+    },
+    {
+      "id": "VGN.VGNHUB",
+      "name": "VGN VHUB",
+      "category": "Утилиты",
+      "description": "Настройка мышей и устройств VGN.",
+      "domain": "vgn.vip",
+      "supportsLocation": false
+    },
+    {
+      "id": "Microsoft.PowerAutomateDesktop",
+      "name": "Power Automate",
+      "category": "Утилиты",
+      "description": "Автоматизация действий на ПК.",
+      "domain": "powerautomate.microsoft.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "FACEITLTD.FACEITClient",
+      "name": "FACEIT",
+      "category": "Игры",
+      "description": "Платформа и античит для соревновательных игр.",
+      "domain": "faceit.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "RockstarGames.Launcher",
+      "name": "Rockstar Games Launcher",
+      "category": "Игры",
+      "description": "Лаунчер игр Rockstar Games.",
+      "domain": "rockstargames.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Roblox.Roblox",
+      "name": "Roblox Player",
+      "category": "Игры",
+      "description": "Игровая платформа Roblox.",
+      "domain": "roblox.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Microsoft.GamingApp",
+      "name": "Xbox",
+      "category": "Игры",
+      "description": "Приложение Xbox для игр и Game Pass.",
+      "domain": "xbox.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Microsoft.Teams",
+      "name": "Microsoft Teams",
+      "category": "Общение",
+      "description": "Чат и видеозвонки для работы.",
+      "domain": "teams.microsoft.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Microsoft.Skype",
+      "name": "Skype",
+      "category": "Общение",
+      "description": "Звонки и видеосвязь.",
+      "domain": "skype.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Gyan.FFmpeg",
+      "name": "FFmpeg",
+      "category": "Мультимедиа",
+      "description": "Набор утилит для конвертации аудио и видео.",
+      "domain": "ffmpeg.org",
+      "supportsLocation": false
+    },
+    {
+      "id": "Clipchamp.Clipchamp",
+      "name": "Microsoft Clipchamp",
+      "category": "Мультимедиа",
+      "description": "Видеоредактор от Microsoft.",
+      "domain": "clipchamp.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "EqualizerAPO",
+      "name": "Equalizer APO",
+      "category": "Мультимедиа",
+      "description": "Системный эквалайзер звука.",
+      "domain": "sourceforge.net",
+      "supportsLocation": false
+    },
+    {
+      "id": "GitHub.GitHubDesktop",
+      "name": "GitHub Desktop",
+      "category": "Разработка",
+      "description": "Графический клиент Git и GitHub.",
+      "domain": "desktop.github.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "JRSoftware.InnoSetup",
+      "name": "Inno Setup",
+      "category": "Разработка",
+      "description": "Создание установщиков для Windows.",
+      "domain": "jrsoftware.org",
+      "supportsLocation": false
+    },
+    {
+      "id": "Oracle.JavaRuntimeEnvironment",
+      "name": "Java Runtime (JRE 8)",
+      "category": "Разработка",
+      "description": "Среда выполнения Java-приложений.",
+      "domain": "java.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Microsoft.DotNet.SDK.8",
+      "name": ".NET SDK 8",
+      "category": "Разработка",
+      "description": "Платформа разработки .NET 8.",
+      "domain": "dotnet.microsoft.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Microsoft.Outlook",
+      "name": "Outlook for Windows",
+      "category": "Офис",
+      "description": "Почта и календарь Microsoft.",
+      "domain": "outlook.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Microsoft.Todo",
+      "name": "Microsoft To Do",
+      "category": "Офис",
+      "description": "Списки задач и напоминания.",
+      "domain": "todo.microsoft.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "Microsoft.Office.OneNote",
+      "name": "OneNote",
+      "category": "Офис",
+      "description": "Заметки Microsoft OneNote.",
+      "domain": "onenote.com",
+      "supportsLocation": false
+    },
+    {
+      "id": "driver-gpu",
+      "name": "Драйвер видеокарты",
+      "category": "Драйверы",
+      "description": "Поиск и установка драйвера видеокарты через Центр обновления Windows (для установленной видеокарты).",
+      "domain": "microsoft.com",
+      "icon": "driver-gpu",
+      "supportsLocation": false,
+      "driverClasses": ["Display"]
+    },
+    {
+      "id": "driver-chipset",
+      "name": "Драйвер чипсета",
+      "category": "Драйверы",
+      "description": "Поиск и установка драйверов чипсета и системных устройств через Центр обновления Windows.",
+      "domain": "microsoft.com",
+      "icon": "driver-chipset",
+      "supportsLocation": false,
+      "driverClasses": ["System", "SCSIAdapter"]
+    },
+    {
+      "id": "driver-audio",
+      "name": "Драйвер звука",
+      "category": "Драйверы",
+      "description": "Поиск и установка драйвера звуковой карты через Центр обновления Windows.",
+      "domain": "microsoft.com",
+      "icon": "driver-audio",
+      "supportsLocation": false,
+      "driverClasses": ["Media"]
+    },
+    {
+      "id": "driver-network",
+      "name": "Драйвер сети и Wi-Fi",
+      "category": "Драйверы",
+      "description": "Поиск и установка драйверов сетевой карты и Wi-Fi через Центр обновления Windows.",
+      "domain": "microsoft.com",
+      "icon": "driver-network",
+      "supportsLocation": false,
+      "driverClasses": ["Net"]
+    },
+    {
+      "id": "NVIDIA.App",
+      "wingetId": "XP8CLZL93F5Z4P",
+      "name": "NVIDIA App",
+      "category": "Утилиты",
+      "description": "Драйверы, настройки графики и игровой оверлей NVIDIA (Microsoft Store).",
+      "domain": "nvidia.com",
+      "supportsLocation": false
+    }
+  ],
+  "presets": [
+    {
+      "id": "basic",
+      "name": "Базовый",
+      "apps": ["Google.Chrome", "7zip.7zip", "RARLab.WinRAR", "Telegram.TelegramDesktop", "VideoLAN.VLC", "Notepad++.Notepad++", "Microsoft.PowerToys", "qBittorrent.qBittorrent", "TheDocumentFoundation.LibreOffice", "Adobe.Acrobat.Reader.64-bit", "vc-redist-x64"]
+    },
+    {
+      "id": "gamer",
+      "name": "Геймер",
+      "apps": ["Valve.Steam", "EpicGames.EpicGamesLauncher", "ElectronicArts.EADesktop", "Ubisoft.Connect", "GOG.Galaxy", "Blizzard.BattleNet", "Discord.Discord", "Telegram.TelegramDesktop", "Yandex.Browser", "github.zapret-discord-youtube", "github.tg-ws-proxy", "NVIDIA.App", "Google.Chrome", "PrismLauncher.PrismLauncher", "OBSProject.OBSStudio", "RARLab.WinRAR", "7zip.7zip", "VideoLAN.VLC", "vc-redist-x64", "vc-redist-x86", "MSI.MSICenter", "Guru3D.RTSS", "Guru3D.Afterburner", "Rakuten.Viber", "Spotify.Spotify", "Yandex.Music", "WhatsApp.WhatsApp", "voidtools.Everything", "Notepad++.Notepad++", "qBittorrent.qBittorrent", "Microsoft.PowerToys", "ShareX.ShareX"]
+    },
+    {
+      "id": "programmer",
+      "name": "Программист",
+      "apps": ["Microsoft.VisualStudioCode", "Git.Git", "Python.Python.3.12", "OpenJS.NodeJS.LTS", "Docker.DockerDesktop", "Microsoft.WindowsTerminal", "Postman.Postman", "DBeaver.DBeaver.Community", "Notepad++.Notepad++", "Microsoft.PowerToys", "7zip.7zip", "Google.Chrome"]
+    },
+    {
+      "id": "office",
+      "name": "Офис",
+      "apps": ["Google.Chrome", "Telegram.TelegramDesktop", "WhatsApp.WhatsApp", "Zoom.Zoom", "7zip.7zip", "RARLab.WinRAR", "VideoLAN.VLC", "TheDocumentFoundation.LibreOffice", "ONLYOFFICE.DesktopEditors", "SumatraPDF.SumatraPDF", "Adobe.Acrobat.Reader.64-bit", "Notion.Notion", "Obsidian.Obsidian"]
+    }
+  ]
+}
